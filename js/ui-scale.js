@@ -1,0 +1,1 @@
+export const ui={u:1},scaleOf=(t,e)=>Math.max(1,Math.min(2.8,Math.round(Math.min(t/1440,e/810)*100)/100));export function fitUi(){const t=ui.u=scaleOf(innerWidth,innerHeight),e=document.body.style;e.setProperty("--u",t),e.zoom=t===1?"":t;for(const o of["vh","vw","dvh","dvw"])e.setProperty("--"+o,t===1?"1"+o:`calc(1${o} / ${t})`)}addEventListener("resize",fitUi);
